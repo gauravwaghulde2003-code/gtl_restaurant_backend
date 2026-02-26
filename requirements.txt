@@ -1,0 +1,11 @@
+flask==3.0.3
+flask-mysqldb==2.0.0
+flask-dance==7.0.0
+oauthlib==3.2.2
+requests-oauthlib==1.3.1
+pyotp==2.9.0
+qrcode==7.4.2
+Pillow
+werkzeug==3.0.3
+python-dotenv>=1.0.0
+flask-cors>=4.0.0
